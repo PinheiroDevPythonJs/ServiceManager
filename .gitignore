@@ -3,3 +3,4 @@ services.json
 tailwind.exe
 __pycache__/
 ServiceManager/__pycache__/
+.service_manager/
