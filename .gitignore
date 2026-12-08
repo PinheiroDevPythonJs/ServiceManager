@@ -1,0 +1,5 @@
+src/
+services.json
+tailwind.exe
+__pycache__/
+ServiceManager/__pycache__/
